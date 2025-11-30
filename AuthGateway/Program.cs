@@ -38,8 +38,8 @@ builder.Services.AddCors(options =>
         policy =>
         {
             policy.WithOrigins(
-                    "https://localhost:5000",
-                    "http://localhost:5100")
+                    "https://localhost:22500",
+                    "http://localhost:22400")
                   .AllowAnyHeader()
                   .AllowAnyMethod()
                   .AllowCredentials();
